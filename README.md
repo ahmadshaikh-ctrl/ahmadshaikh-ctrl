@@ -1,84 +1,29 @@
-<div align="center">
-  <img src="assets/banner.svg" alt="Ahmad Shaikh — CS Student and Practical Web Developer" width="100%" />
-  <br /><br />
-  <img src="assets/avatar.png" alt="Ahmad Shaikh pixel-art avatar" width="150" />
-  <h1>Ahmad Shaikh</h1>
-  <h3>CS Student | Practical Web Developer</h3>
-  <p>
-    <img src="https://img.shields.io/badge/BS_Computer_Science-HITMS-202020?style=flat-square&labelColor=30363D" alt="BS Computer Science at HITMS" />
-    <img src="https://img.shields.io/badge/3rd_Semester-A3E635?style=flat-square&labelColor=202020" alt="Third semester" />
-    <img src="https://img.shields.io/badge/Location-Latifabad%2C_Hyderabad-202020?style=flat-square&labelColor=30363D" alt="Latifabad, Hyderabad" />
-  </p>
-  <p>
-    <a href="https://github.com/ahmadshaikh-ctrl">
-      <img src="https://img.shields.io/badge/GitHub-ahmadshaikh--ctrl-181B20?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-    </a>
-    <a href="https://www.linkedin.com/in/muhammad-ahmad-shaikh-116234434">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
-    </a>
-    <a href="mailto:ahmadshaikh.nb@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact-A3E635?style=for-the-badge&logo=gmail&logoColor=111111" alt="Email Ahmad" />
-    </a>
-  </p>
-</div>
+<h1 align="center">Hi 👋, I'm Ahmad Shaikh</h1>
+<h3 align="center">A passionate full-stack developer from Pakistan</h3>
 
----
+- 🔭 I’m currently working on [Netguru AI Sales Agent](https://github.com/ahmadshaikh-ctrl/Netguru_AI_Sales_Agent.git)
 
-## About
+- 🌱 I’m currently learning **AI/ML Engineering, PM2, React Native**
 
-I'm Ahmad Shaikh, a **BS Computer Science student at HITMS**, currently in my **3rd semester**. I work with modern web technologies across frontend development, backend development, and databases, with a focus on building practical web applications.
+- 👯 I’m looking to collaborate on [Rx-Bridge](https://github.com/ahmadshaikh-ctrl/RxBridge-Smart-Dispensary-System.git)
 
-## Technology Stack
+- 🤝 I’m looking for help with [AI Fitness Coach](https://github.com/ahmadshaikh-ctrl/AI-FitnessCoach-Frontend.git)
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=js,html,css,tailwind,react,vite,nodejs,express,mongodb,postgres&theme=dark" alt="JavaScript, HTML, CSS, Tailwind CSS, React, Vite, Node.js, Express, MongoDB and PostgreSQL" />
-</div>
+- 👨‍💻 All of my projects are available at [https://github.com/ahmadshaikh-ctrl/Portfolio.git](https://github.com/ahmadshaikh-ctrl/Portfolio.git)
 
-### Frontend
+- 📫 How to reach me **ahmadshaikh.nb@gmail.com**
 
-`JavaScript` · `HTML` · `CSS` · `Tailwind CSS` · `React` · `Vite`
+- ⚡ Fun fact **I think i will grab a job in Microsoft**
 
-### Backend & Databases
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/muhammad-ahmad-shaikh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="muhammad-ahmad-shaikh" height="30" width="40" /></a>
+<a href="https://www.leetcode.com/ahmadshaikh-leet" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="ahmadshaikh-leet" height="30" width="40" /></a>
+</p>
 
-`Node.js` · `Express.js` · `MongoDB` · `PostgreSQL`
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
 
-### Runtime & Process Management
+<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=ahmadshaikh-ctrl&show_icons=true&locale=en&layout=compact" alt="ahmadshaikh-ctrl" /></p>
 
-`PM2`
-
-## Selected Projects
-
-<div align="center">
-  <table>
-    <tr>
-      <td width="50%" valign="top">
-        <strong>01 / Netguru AI Sales Agent</strong><br /><br />
-        <a href="https://github.com/ahmadshaikh-ctrl/Netguru_AI_Sales_Agent">View repository →</a>
-      </td>
-      <td width="50%" valign="top">
-        <strong>02 / Rx-Bridge Smart Dispensary System</strong><br /><br />
-        <a href="https://github.com/ahmadshaikh-ctrl/RxBridge-Smart-Dispensary-System">View repository →</a>
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" valign="top">
-        <strong>03 / AI Fitness Coach</strong><br /><br />
-        <a href="https://github.com/ahmadshaikh-ctrl/AI-FitnessCoach-Frontend">View repository →</a>
-      </td>
-    </tr>
-  </table>
-</div>
-
-## Connect
-
-- **GitHub:** [@ahmadshaikh-ctrl](https://github.com/ahmadshaikh-ctrl)
-- **LinkedIn:** [Muhammad Ahmad Shaikh](https://www.linkedin.com/in/muhammad-ahmad-shaikh-116234434)
-- **Email:** [ahmadshaikh.nb@gmail.com](mailto:ahmadshaikh.nb@gmail.com)
-- **Portfolio repository:** [Portfolio](https://github.com/ahmadshaikh-ctrl/Portfolio)
-- **Location:** Latifabad, Hyderabad, Pakistan
-
----
-
-<div align="center">
-  <sub>Thanks for visiting my profile.</sub>
-</div>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ahmadshaikh-ctrl&" alt="ahmadshaikh-ctrl" /></p>
